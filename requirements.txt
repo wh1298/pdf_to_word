@@ -1,0 +1,4 @@
+streamlit==1.50.0
+PyPDF2==3.0.1
+python-docx==1.2.0
+# pinned based on current environment; run `pip freeze` to capture full exact versions
